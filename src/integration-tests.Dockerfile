@@ -4,7 +4,7 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS net-builder
 ARG SECRETS_FILE_PATH=
 
 # install node.js
-ARG NODE_MAJOR=20
+ARG NODE_MAJOR=22
 RUN curl -SLO https://deb.nodesource.com/nsolid_setup_deb.sh \
     && chmod 500 nsolid_setup_deb.sh \
     && ./nsolid_setup_deb.sh ${NODE_MAJOR} \
